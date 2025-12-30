@@ -1,0 +1,114 @@
+/* --------------------------- */
+/* FUNDO DO FORMULÁRIO         */
+/* --------------------------- */
+.formulario-scope .form-bg {
+  background-image: url('/formulario/fundoform.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.formulario-scope .container-bg-white {
+  background-color: white;
+  backdrop-filter: blur(4px);
+}
+
+/* --------------------------- */
+/* ANIMAÇÃO SHAKE (ERRO)       */
+/* --------------------------- */
+@keyframes shake {
+  0%   { transform: translateX(0); }
+  15%  { transform: translateX(-4px); }
+  30%  { transform: translateX(4px); }
+  45%  { transform: translateX(-4px); }
+  60%  { transform: translateX(4px); }
+  75%  { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+.formulario-scope .animate-shake {
+  animation: shake 0.25s ease-in-out;
+}
+
+/* --------------------------- */
+/* ANIMAÇÃO FADE-SCALE         */
+/* --------------------------- */
+@keyframes fade-scale {
+  0% { opacity: 0.4; transform: scale(0.92); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.formulario-scope .animate-fade-scale {
+  animation: fade-scale 0.36s cubic-bezier(.2,.8,.2,1);
+}
+
+/* --------------------------- */
+/* ANIMAÇÃO FADE               */
+/* --------------------------- */
+@keyframes fade {
+  0% { opacity: 0; transform: translateY(-2px); }
+  100% { opacity: 0.85; transform: translateY(0); }
+}
+
+.formulario-scope .animate-fade {
+  animation: fade 0.32s ease-out;
+}
+
+/* ============================================================= */
+/*                   ESTILOS DOS INPUTS                          */
+/* ============================================================= */
+
+.formulario-scope .input-base {
+  border: 1px solid #000 !important;
+  border-radius: 3px;
+  padding: 0.5rem 1rem;
+  width: 100%;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.formulario-scope .input-base:focus {
+  border-color: #016ad1 !important;
+  border-width: 2px !important;
+  outline: none !important;
+}
+
+.formulario-scope .input-error {
+  border-color: #ff0000 !important;
+  border-width: 2px !important;
+  animation: shake 0.25s ease-in-out;
+}
+
+.formulario-scope .error-text {
+  color: #ff0000 !important;
+  font-size: 11px;
+  font-weight: 400 !important;
+  position: absolute;
+  top: -3px;
+  right: 0;
+  opacity: 0.9;
+}
+
+.formulario-scope .required-star {
+  color: #ff0000;
+  margin-right: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* ============================================================= */
+/* SCROLL PERSONALIZADO DO DROPDOWN E RESUMO                     */
+/* ============================================================= */
+
+.formulario-scope ::-webkit-scrollbar {
+  width: 6px;
+}
+
+.formulario-scope ::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 10px;
+}
+
+.formulario-scope ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
